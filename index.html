@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Event Registration</h2>
+
+        <form>
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+
+            <div class="form-group">
+                <label for="event">Select Event</label>
+                <select id="event">
+                    <option>Workshop</option>
+                    <option>Seminar</option>
+                    <option>Community Meetup</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Preferences</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Morning Session</label>
+                    <label><input type="checkbox"> Afternoon Session</label>
+                    <label><input type="checkbox"> Networking</label>
+                </div>
+            </div>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
+</body>
+</html>
